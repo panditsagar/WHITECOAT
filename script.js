@@ -5,7 +5,7 @@
 /* Razorpay payment page for the Rs 500 consultation (same page as https://rzp.io/rzp/jOLhuYEU).
    The full address is used so the doctor's email and phone can be filled in for them;
    the short link drops those. While this is empty, the button shows but does nothing. */
-const BOOKING_URL = "https://pages.razorpay.com/pl_U59MUHveXeFyhj/view";
+const BOOKING_URL = "https://pages.razorpay.com/pl_U5BBpGkJ5LyJjP/view";
 
 /* Where the answers are sent. api/submit.js saves them in the Neon database.
    The database password lives on the server only, never in this file. */
