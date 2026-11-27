@@ -1,0 +1,6 @@
+# files that should not be uploaded to the live website
+.env
+.env.*
+dev-server.js
+schema.sql
+google-sheet-script.gs

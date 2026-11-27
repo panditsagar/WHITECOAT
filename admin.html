@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Whitecoat | Responses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- Sign in -->
+<main class="login" id="login" hidden>
+  <form id="login-form">
+    <div class="logo">white<span>coat</span></div>
+    <h1>Admin sign in</h1>
+    <input type="text" name="username" value="admin" autocomplete="username" hidden>
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" required autofocus>
+    <p class="error" id="login-error" role="alert" hidden></p>
+    <button class="primary" id="login-button" type="submit">Sign in</button>
+  </form>
+</main>
+
+<!-- All responses -->
+<div id="dashboard" hidden>
+  <header>
+    <div class="logo">white<span>coat</span></div>
+    <div class="actions">
+      <button type="button" id="refresh" data-icon="refresh"><span>Refresh</span></button>
+      <button type="button" id="export" class="solid" data-icon="download"><span>Download CSV</span></button>
+      <button type="button" id="logout" data-icon="logout"><span>Sign out</span></button>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="stats" id="stats" aria-label="Summary"></section>
+
+    <div class="toolbar">
+      <h1>Responses <span id="count"></span></h1>
+      <div class="search" data-icon="search">
+        <input id="search" type="search" placeholder="Search name, city, phone..." aria-label="Search responses">
+      </div>
+    </div>
+    <p class="error" id="load-error" role="alert" hidden></p>
+    <div class="notice" id="notice" hidden></div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Doctor</th>
+            <th scope="col">City</th>
+            <th scope="col">Phone</th>
+            <th scope="col">Email</th>
+            <th scope="col">Payment</th>
+            <th scope="col">Date</th>
+            <th scope="col"><span class="sr-only">Open</span></th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p class="empty" id="empty" hidden></p>
+    </div>
+  </main>
+</div>
+
+<!-- One response in full -->
+<dialog id="detail" aria-labelledby="detail-name">
+  <div class="detail-head">
+    <div class="detail-top">
+      <div class="avatar" id="detail-avatar" aria-hidden="true"></div>
+      <div>
+        <h2 id="detail-name"></h2>
+        <p id="detail-sub"></p>
+      </div>
+      <button type="button" id="close" aria-label="Close">&#10005;</button>
+    </div>
+    <div class="quick" id="detail-actions"></div>
+  </div>
+  <div id="detail-body"></div>
+</dialog>
+
+<script src="admin.js"></script>
+</body>
+</html>

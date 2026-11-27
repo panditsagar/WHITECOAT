@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whitecoat | Practice Growth Assessment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <button class="back" id="back" type="button" aria-label="Back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    <b>Back</b>
+  </button>
+  <div class="logo">white<span>coat</span></div>
+  <div class="progress" id="progress" role="progressbar" aria-label="Assessment progress" aria-valuemin="0" aria-valuemax="100">
+    <div id="bar"></div>
+  </div>
+</header>
+
+<main>
+  <section class="step" id="step">
+    <div class="prompt">
+      <svg class="mascot" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <radialGradient id="orb" cx="38%" cy="30%" r="75%">
+            <stop offset="0" stop-color="#effcf7"/>
+            <stop offset=".35" stop-color="#b4ead8"/>
+            <stop offset=".7" stop-color="#45bba5"/>
+            <stop offset="1" stop-color="#14897b"/>
+          </radialGradient>
+        </defs>
+        <circle cx="50" cy="50" r="48" fill="#0f6f64"/>
+        <circle cx="50" cy="47" r="39" fill="url(#orb)"/>
+        <ellipse cx="36" cy="24" rx="12" ry="6" fill="#fff" opacity=".6" transform="rotate(-30 36 24)"/>
+        <g fill="#08302b">
+          <ellipse class="eye" cx="37" cy="48" rx="5" ry="6.5"/>
+          <ellipse class="eye" cx="63" cy="48" rx="5" ry="6.5"/>
+        </g>
+        <path d="M42 62q8 7 16 0" fill="none" stroke="#08302b" stroke-width="3" stroke-linecap="round"/>
+        <g fill="#ff9f87" opacity=".6"><circle cx="28" cy="60" r="5"/><circle cx="72" cy="60" r="5"/></g>
+      </svg>
+      <div>
+        <h1 id="title" tabindex="-1"></h1>
+        <p class="hint" id="hint"></p>
+      </div>
+    </div>
+    <div id="body"></div>
+  </section>
+</main>
+
+<footer id="footer"></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
