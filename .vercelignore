@@ -4,3 +4,4 @@
 dev-server.js
 schema.sql
 google-sheet-script.gs
+test-payment.js
