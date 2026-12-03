@@ -15,6 +15,7 @@ const FILES = {
   "/index.html": ["index.html", "text/html"],
   "/styles.css": ["styles.css", "text/css"],
   "/script.js":  ["script.js", "text/javascript"],
+  "/thank-you.html": ["thank-you.html", "text/html"],
   "/admin.html": ["admin.html", "text/html"],
   "/admin.css":  ["admin.css", "text/css"],
   "/admin.js":   ["admin.js", "text/javascript"]
