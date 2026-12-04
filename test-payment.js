@@ -13,7 +13,7 @@ import { createHash, createHmac } from "node:crypto";
 
 try { process.loadEnvFile(new URL(".env", import.meta.url)); } catch { /* no .env file */ }
 
-const SITE = process.env.SITE_URL || "https://whitecoat-gamma.vercel.app";
+const SITE = process.env.SITE_URL || "https://whitecoat.thenexoradigitals.in";
 const [status = "paid", email = "test@example.com", phone = "9999999999"] = process.argv.slice(2);
 const secret = process.env.RAZORPAY_WEBHOOK_SECRET;
 
