@@ -24,6 +24,7 @@ async function onComplete(answers) {
   if (!response.ok || !result.ok) {
     throw new Error(result.error || `The answers were not saved (${response.status})`);
   }
+  if (window.fbq) fbq("track", "Lead");   // Meta Pixel: assessment saved
 }
 
 /* =================================================================
