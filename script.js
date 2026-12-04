@@ -2,7 +2,7 @@
    SETTINGS
    ================================================================= */
 
-/* Razorpay payment page for the Rs 500 consultation (same page as https://rzp.io/rzp/jOLhuYEU).
+/* Razorpay payment page for the Rs 499 consultation (same page as https://rzp.io/rzp/jOLhuYEU).
    The full address is used so the doctor's email and phone can be filled in for them;
    the short link drops those. While this is empty, the button shows but does nothing. */
 const BOOKING_URL = "https://pages.razorpay.com/pl_U59MUHveXeFyhj/view";
@@ -273,7 +273,7 @@ function render() {
     heading("Thank you, Doctor.");
     const booking = el("div", "card");
     booking.append(
-      el("strong", "", "Consultation booking: ₹500"),
+      el("strong", "", "Consultation booking: ₹499"),
       el("p", "", "The amount is fully refundable after you attend your scheduled consultation.")
     );
     $("body").replaceChildren(message(

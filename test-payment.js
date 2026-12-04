@@ -28,7 +28,7 @@ if (!secret) stop("Add RAZORPAY_WEBHOOK_SECRET=your-secret to the .env file, the
 // the same email and phone always give the same test ID, so "paid" can later become "refunded"
 const id = "pay_TEST_" + createHash("sha256").update(email.toLowerCase() + phone).digest("hex").slice(0, 12);
 const payment = {
-  id, amount: 50000, currency: "INR", email, contact: "+91" + phone, method: "test",
+  id, amount: 49900, currency: "INR", email, contact: "+91" + phone, method: "test",
   created_at: Math.floor(Date.now() / 1000), amount_refunded: 0
 };
 
@@ -64,7 +64,7 @@ if (status === "failed") {
   await send("payment.failed");
 } else {
   await send("payment.captured");
-  if (status === "refunded") await send("refund.processed", { amount_refunded: 50000 }, { amount: 50000 });
+  if (status === "refunded") await send("refund.processed", { amount_refunded: 49900 }, { amount: 49900 });
 }
 console.log("Accepted. Now click Refresh on the admin page.");
 console.log("\nWhen you finish testing, run this in Neon's SQL Editor:");

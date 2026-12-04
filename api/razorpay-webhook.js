@@ -4,9 +4,9 @@
 import { neon } from "@neondatabase/serverless";
 import { createHmac, timingSafeEqual } from "node:crypto";
 
-/* The consultation fee in paise (50000 = Rs 500). A little extra is allowed in case
+/* The consultation fee in paise (49900 = Rs 499). A little extra is allowed in case
    Razorpay adds a convenience fee. Other amounts are ignored. Change if the fee changes. */
-const MIN_AMOUNT = 50000;
+const MIN_AMOUNT = 49900;
 const MAX_AMOUNT = 55000;
 
 const EVENTS = {

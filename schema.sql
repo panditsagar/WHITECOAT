@@ -35,7 +35,7 @@ create index if not exists assessments_created_at_idx on assessments (created_at
 create table if not exists payments (
   payment_id       text        primary key,
   status           text        not null,            -- authorized, captured, failed
-  amount           integer     not null,            -- in paise: 50000 = Rs 500
+  amount           integer     not null,            -- in paise: 49900 = Rs 499
   amount_refunded  integer     not null default 0,
   email            text,
   phone            text,                            -- last 10 digits
